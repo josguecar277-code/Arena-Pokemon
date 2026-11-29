@@ -4,5 +4,5 @@
 
 
 <template>
-    
+  <div>Pendiente</div>
 </template>
