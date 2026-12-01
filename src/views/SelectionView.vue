@@ -43,12 +43,6 @@ function comenzar() {
     <p class="mt-4">Jugador 1: {{ elegido1?.nombre }}</p>
     <p>Jugador 2: {{ elegido2?.nombre }}</p>
 
-    <button
-      :disabled="!elegido1 || !elegido2"
-      @click="comenzar"
-      class="mt-4 bg-red-600 text-white px-6 py-2 rounded disabled:opacity-50"
-    >
-      Comenzar Batalla
-    </button>
+    <button :disabled="!elegido1 || !elegido2" @click="comenzar"class="mt-4 bg-red-600 text-white px-6 py-2 rounded disabled:opacity-50">Comenzar Batalla</button>
   </div>
 </template>

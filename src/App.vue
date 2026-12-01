@@ -34,12 +34,7 @@ function reiniciar() {
 
   <SelectionView v-else-if="vista === 'seleccion'" @iniciar="iniciarBatalla" />
 
-  <ArenaView
-    v-else-if="vista === 'batalla'"
-    :jugador1="jugador1"
-    :jugador2="jugador2"
-    @terminar="terminarBatalla"
-  />
+  <ArenaView v-else-if="vista === 'batalla'":jugador1="jugador1":jugador2="jugador2"@terminar="terminarBatalla"/>
 
   <VictoryView v-else :ganador="ganador" @reiniciar="reiniciar" />
 </template>
