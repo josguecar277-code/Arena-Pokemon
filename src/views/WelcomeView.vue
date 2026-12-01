@@ -1,7 +1,7 @@
 <script setup>
 import { ref, onMounted } from 'vue'
 import { obtenerPokemon } from '../api/pokeapi'
-import TarjetaPokemon from './TarjetaPokemon.vue'
+import PokemonCard from '../components/PokemonCard.vue'
 
 const pokemones = ref([])
 const elegido1 = ref(null)
@@ -32,7 +32,7 @@ function comenzar() {
     <h1 class="text-3xl font-bold mb-4">ARENA POKÉMON</h1>
 
     <div class="grid grid-cols-3 gap-4">
-      <TarjetaPokemon
+      <PokemonCard
         v-for="p in pokemones"
         :key="p.id"
         :pokemon="p"
